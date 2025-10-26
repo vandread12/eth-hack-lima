@@ -36,7 +36,12 @@ const API = `${BACKEND_URL}/api`;
 
 const Dashboard = () => {
   const { user, logout } = useAuth();
-  const { connectWallet, authenticated: privyAuthenticated, user: privyUser } = usePrivy();
+  // Mock Privy wallet connection for demo
+  const mockWallet = {
+    connectWallet: () => Promise.resolve({ address: '0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb' }),
+    authenticated: false,
+    user: null
+  };
   
   const [deudorId, setDeudorId] = useState(50); // Default test ID
   const [taxRecords, setTaxRecords] = useState([]);
