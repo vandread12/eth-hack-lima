@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
-import { PrivyProvider } from '@privy-io/react-auth';
 import { Toaster } from 'sonner';
 import '@/App.css';
 import LandingPage from './pages/LandingPage';
