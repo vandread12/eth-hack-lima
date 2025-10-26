@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from 'react';
 import { useAuth } from '../contexts/AuthContext';
-import { usePrivy } from '@privy-io/react-auth';
 import axios from 'axios';
 import { toast } from 'sonner';
 import { 
