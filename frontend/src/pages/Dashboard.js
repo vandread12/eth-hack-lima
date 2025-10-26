@@ -107,9 +107,9 @@ const Dashboard = () => {
 
   const handleConnectWallet = async () => {
     try {
-      await connectWallet();
+      await mockWallet.connectWallet();
       setWalletConnected(true);
-      toast.success('Wallet conectada exitosamente');
+      toast.success('Wallet conectada exitosamente (MOCK)');
     } catch (error) {
       console.error('Wallet connection error:', error);
       toast.error('Error al conectar wallet');
