@@ -137,7 +137,7 @@ const Dashboard = () => {
   };
 
   const handlePayment = async (amount) => {
-    if (!walletConnected && !privyAuthenticated) {
+    if (!walletConnected && !mockWallet.authenticated) {
       toast.error('Conecta tu wallet primero');
       return;
     }
@@ -147,7 +147,7 @@ const Dashboard = () => {
         `${API}/payments/crypto`,
         {
           amount,
-          wallet_address: privyUser?.wallet?.address || '0x0000000000000000000000000000000000000000',
+          wallet_address: '0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb',
         },
         { withCredentials: true }
       );
