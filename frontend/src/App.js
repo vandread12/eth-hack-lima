@@ -45,24 +45,16 @@ function AppContent() {
 }
 
 function App() {
+  // Mock Privy for development - in production, use real Privy App ID
+  const MockPrivyProvider = ({ children }) => children;
+  
   return (
-    <PrivyProvider
-      appId="mock-privy-app-id"
-      config={{
-        appearance: {
-          theme: 'light',
-          accentColor: '#4F46E5',
-        },
-        embeddedWallets: {
-          createOnLogin: 'users-without-wallets',
-        },
-      }}
-    >
+    <MockPrivyProvider>
       <AuthProvider>
         <AppContent />
         <Toaster position="top-right" richColors />
       </AuthProvider>
-    </PrivyProvider>
+    </MockPrivyProvider>
   );
 }
 
