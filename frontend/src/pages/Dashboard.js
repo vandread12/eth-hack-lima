@@ -192,12 +192,12 @@ const Dashboard = () => {
           <div className="flex items-center gap-4">
             <Button
               onClick={handleConnectWallet}
-              variant={walletConnected || privyAuthenticated ? 'default' : 'outline'}
+              variant={walletConnected || mockWallet.authenticated ? 'default' : 'outline'}
               className="flex items-center gap-2"
               data-testid="connect-wallet-button"
             >
               <Wallet className="w-4 h-4" />
-              {walletConnected || privyAuthenticated ? 'Wallet Conectada' : 'Conectar Wallet'}
+              {walletConnected || mockWallet.authenticated ? 'Wallet Conectada' : 'Conectar Wallet'}
             </Button>
 
             <DropdownMenu>
