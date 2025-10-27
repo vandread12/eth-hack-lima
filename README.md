@@ -1,4 +1,4 @@
-# TaxChain - Plataforma de Gestión Tributaria Inmobiliaria
+# Arbi - Plataforma de Gestión Tributaria Inmobiliaria
 
 Aplicación web full-stack para la gestión de bienes inmuebles con tecnología blockchain, que permite a propietarios consultar impuestos, infracciones y cobranzas coactivas, con integración de Azure Data Lake Gen 2 (mock), Smart Contracts en Scroll Network, y pagos con crypto.
 
